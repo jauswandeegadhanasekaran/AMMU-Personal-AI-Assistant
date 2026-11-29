@@ -1,0 +1,8 @@
+{
+  "name": "Ammu - Your AI Companion",
+  "description": "A warm, emotionally intelligent personal AI assistant named Ammu. She listens, understands, and speaks with empathy.",
+  "requestFramePermissions": [
+    "microphone"
+  ],
+  "majorCapabilities": []
+}
